@@ -1,0 +1,6 @@
+[submodule "ultra96v2-convolution-hardware"]
+	path = ultra96v2-convolution-hardware
+	url = https://github.com/ppg0921/ultra96v2-convolution-hardware.git
+[submodule "ultra96v2-convolution-software"]
+	path = ultra96v2-convolution-software
+	url = https://github.com/ppg0921/ultra96v2-convolution-software.git
